@@ -4,7 +4,7 @@ A music app for Windows: your Spotify playlists, with a nice player, that keeps 
 
 ## Download
 
-👉 **[Download Wave.zip](https://github.com/L3TH7L420/mp3-thing/releases/latest/download/Wave.zip)**
+👉 **[Download Wave.zip](https://github.com/L3TH7L420/mp3-thing/raw/main/Wave.zip)**
 
 1. Unzip it anywhere (Desktop, Documents…).
 2. Open the **Wave** folder and double-click **SpotifyBoost.exe**.
