@@ -1,6 +1,6 @@
 {
-  "version": "2.4.0",
-  "url": "https://raw.githubusercontent.com/L3TH7L420/mp3-thing/main/releases/v2.4.0/SpotifyBoost.exe",
-  "sha256": "e825c2992d748c51b97e0d222c2b8c03a1e71e95cd6608e37ba7baefd79b8973",
-  "notes": "YouTube Music and Internet Archive backups, shows where each song plays from"
+  "version": "2.5.0",
+  "url": "https://raw.githubusercontent.com/L3TH7L420/mp3-thing/main/releases/v2.5.0/SpotifyBoost.exe",
+  "sha256": "6fa34197aa4e45783c50a339b8bb9a0d2005408b9ab1d8e5dad87d1087729c9e",
+  "notes": "No more 30-second previews; Check for new version button on greyed-out songs"
 }
