@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "url": "https://raw.githubusercontent.com/L3TH7L420/mp3-thing/main/releases/v2.1.0/SpotifyBoost.exe",
-  "sha256": "735f27fcdc65475a7367fc9a6a8a3e26918667f8481895be094b7bfce485dfe7",
-  "notes": "Backup sources (more YouTube, SoundCloud, Spotify, Deezer), greyed-out songs, look-it-up sites"
+  "version": "2.2.0",
+  "url": "https://raw.githubusercontent.com/L3TH7L420/mp3-thing/main/releases/v2.2.0/SpotifyBoost.exe",
+  "sha256": "b4f17bc52317b6b400834d630240c7162e74ecd83584e1d5b7929a6177021115",
+  "notes": "Updates button, update check on start with a small updater window"
 }
