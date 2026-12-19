@@ -1,6 +1,6 @@
 {
-  "version": "2.5.0",
-  "url": "https://raw.githubusercontent.com/L3TH7L420/mp3-thing/main/releases/v2.5.0/SpotifyBoost.exe",
-  "sha256": "6fa34197aa4e45783c50a339b8bb9a0d2005408b9ab1d8e5dad87d1087729c9e",
-  "notes": "No more 30-second previews; Check for new version button on greyed-out songs"
+  "version": "2.5.1",
+  "url": "https://raw.githubusercontent.com/L3TH7L420/mp3-thing/main/releases/v2.5.1/SpotifyBoost.exe",
+  "sha256": "3bee28e1de2d9e959d84fe68cdecca7b853359c7a200c0563954fbf1c391b3ff",
+  "notes": "Stricter length check (within 15 seconds)"
 }
